@@ -1,0 +1,13 @@
+# 33 Apartments for Rent in ZIP 33050 (Marathon area)
+
+> 33 rentals in ZIP 33050 (Marathon area), from $1,850. Median rent $5,000/month. Photos, beds, size and price, updated daily.
+
+## Key figures
+
+1. How many rentals are there in ZIP 33050 (Marathon area)? 33 active listings as of December 18, 2026, without duplicates.
+2. 33 rentals in ZIP 33050 (Marathon area), from $1,850. Median rent $5,000/month. Photos, beds, size and price, updated daily.
+3. How much does it cost to rent in ZIP 33050 (Marathon area)? There are 33 apartments in ZIP 33050 (Marathon area) for rent today, houses included. The median rent is $5,000 per month; 8 in 10 are between $2,960 and $14,800. Per sq ft: $4.20.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/marathon-fl/33050](https://www.aptologia.com/us/rent/marathon-fl/33050)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
